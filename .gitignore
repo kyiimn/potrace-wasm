@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Emscripten intermediate files
+*.o
+*.wasm
+*.js.map
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+
+# npm pack output
+*.tgz
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# OMO / codegraph
+.omo/
+.codegraph/
+
+# Test coverage
+coverage/
